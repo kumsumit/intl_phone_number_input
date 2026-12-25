@@ -40,7 +40,7 @@ class MaterialSelectorButton extends StatelessWidget {
   Widget _buildItem({bool inDropdownList = false}) {
     return Item(
       country: country,
-      showFlag: selectorConfig.showFlags,
+      showFlag: selectorConfig.showInputFlag ?? selectorConfig.showFlags,
       leadingPadding: selectorConfig.leadingPadding,
       trailingPadding: inDropdownList ? null : selectorConfig.trailingPadding,
       trailingSpace: selectorConfig.trailingSpace,

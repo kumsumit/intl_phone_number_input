@@ -36,7 +36,7 @@ class FluentSelectorButton extends StatelessWidget {
   Widget _buildItem(Country? itemCountry) {
     return Item(
       country: itemCountry,
-      showFlag: selectorConfig.showFlags,
+      showFlag: selectorConfig.showInputFlag ?? selectorConfig.showFlags,
       leadingPadding: selectorConfig.leadingPadding,
       trailingSpace: selectorConfig.trailingSpace,
       textStyle: selectorTextStyle,

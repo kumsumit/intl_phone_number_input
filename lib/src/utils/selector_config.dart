@@ -16,6 +16,9 @@ class SelectorConfig {
   /// Whether to show flags in the selector button, dropdown items, and list rows.
   final bool showFlags;
 
+  /// Whether the selector button shows the flag. Falls back to [showFlags].
+  final bool? showInputFlag;
+
   /// Optional custom sort order for the country list.
   ///
   /// When omitted, the incoming list order is preserved unless other widget
@@ -55,6 +58,7 @@ class SelectorConfig {
   const SelectorConfig({
     this.selectorType = PhoneInputSelectorType.DROPDOWN,
     this.showFlags = true,
+    this.showInputFlag,
     this.countryComparator,
     this.setSelectorButtonAsPrefixIcon = false,
     this.leadingPadding,

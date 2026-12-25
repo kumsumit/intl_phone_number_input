@@ -38,7 +38,7 @@ class MacosSelectorButton extends StatelessWidget {
   Widget _buildItem(Country? itemCountry, {double? maximumFlagSize}) {
     return Item(
       country: itemCountry,
-      showFlag: selectorConfig.showFlags,
+      showFlag: selectorConfig.showInputFlag ?? selectorConfig.showFlags,
       leadingPadding: selectorConfig.leadingPadding,
       trailingSpace: selectorConfig.trailingSpace,
       textStyle: selectorTextStyle,

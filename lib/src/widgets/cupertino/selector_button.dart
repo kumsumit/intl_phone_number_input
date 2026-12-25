@@ -48,7 +48,7 @@ class CupertinoSelectorButton extends StatelessWidget {
           : null,
       child: Item(
         country: country,
-        showFlag: selectorConfig.showFlags,
+        showFlag: selectorConfig.showInputFlag ?? selectorConfig.showFlags,
         leadingPadding: selectorConfig.leadingPadding,
         trailingSpace: selectorConfig.trailingSpace,
         textStyle: selectorTextStyle,

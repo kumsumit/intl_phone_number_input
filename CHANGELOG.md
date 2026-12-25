@@ -1,3 +1,9 @@
+## [0.7.6]
+Merged upstream 0.7.6 into this fork.
+* Added Thai country names to the example country list, took upstream's `Türkiye` spelling and fixed the Sint Maarten `el`/`yue` names
+* Added `SelectorConfig.showInputFlag` to control the selector button's flag separately from the list
+* Upstream's other 0.7.6 fixes and its hint patterns are covered by this fork's own widgets (metadata example numbers as hints, value comparison of `initialValue`, controller disposal)
+
 ## [0.7.3+2]
 * Added configurable metadata-backed phone-number types with `acceptedPhoneTypes`.
 * Added `onInputTypeChanged` and `PhoneNumberMetadataPolicy` for number-type-aware workflows.
